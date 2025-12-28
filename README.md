@@ -1,20 +1,3 @@
-## Self-Generated Deepfake Example
-
-To illustrate the concept of deepfakes and the input this program might receive, here's an example of a deepfake video generated using Google Flow, alongside the original profile picture used to create it.
-
-### Original Profile Picture
-
-![Original Profile Picture](inputs/DeepFake_dataset/pfp/0.jpg)
-
-### Generated Deepfake Video
-
-![](inputs/DeepFake_dataset/Deepfake/0.mp4)
-(Note: This video is linked as a local file and may not render directly on GitHub's web interface. It is intended for local viewing after cloning the repository.)
-<br>
-(For GitHub web interface viewing: [Generated Video on GitHub Assets](https://github.com/AI-RamatGan/Deepfake_Recognition/assets/156947094/e0a0684f-e2c7-4384-a82f-28782a20f922))
-
----
-
 # Deepfake Recognition
 
 This program is a deepfake detection tool that analyzes a video to determine if it's a deepfake. It simulates a user verification scenario where the program acts as if it received a user verification video. It uses a combination of computer vision techniques to detect common artifacts found in deepfake videos, such as unnatural eye-blinking patterns and inconsistent head movements. The dataset videos contain users looking right, left, up, and down, which can serve as a contextual understanding of the video's purpose, though gaze tracking is not actively used as a deepfake detection method in this implementation.
@@ -70,6 +53,23 @@ The `dataset.csv` file contains the following columns:
 *   **`image`**: The relative path to the profile picture (`.jpg` or `.jpeg`) for the corresponding `id` within the `pfp/` directory.
 *   **`deepfake`**: The relative path to a deepfake video file (`.mp4` or `.mov`) of the person within the `Deepfake/` directory. (Note: Some entries might be empty if no deepfake video is available for that ID).
 *   **`video`**: The relative path to a real video file (`.mp4` or `.mov`) of the person within the `RealVideo/` directory. (Note: Some entries might be empty if no real video is available for that ID).
+
+---
+
+## Self-Generated Deepfake Example
+
+To illustrate the concept of deepfakes and the input this program might receive, here's an example of a deepfake video generated using Google Flow, alongside the original profile picture used to create it.
+
+### Original Profile Picture
+
+![Original Profile Picture](inputs/DeepFake_dataset/pfp/0.jpg)
+
+### Generated Deepfake Video
+
+![](inputs/DeepFake_dataset/Deepfake/0.mp4)
+(Note: This video is linked as a local file and may not render directly on GitHub's web interface. It is intended for local viewing after cloning the repository.)
+<br>
+(For GitHub web interface viewing: [Generated Video on GitHub Assets](https://github.com/AI-RamatGan/Deepfake_Recognition/assets/156947094/e0a0684f-e2c7-4384-a82f-28782a20f922))
 
 ---
 
