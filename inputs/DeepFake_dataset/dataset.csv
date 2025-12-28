@@ -1,0 +1,8 @@
+id,image,deepfake,video
+0,pfp/0.jpg,Deepfake/0.mp4,
+1,pfp/1.jpg,Deepfake/1.mp4,RealVideo/1.mp4
+2,pfp/2.jpg,Deepfake/2.mp4,RealVideo/2.mp4
+3,pfp/3.jpg,,
+4,pfp/4.jpg,Deepfake/4.mp4,RealVideo/4.mp4
+5,pfp/5.jpeg,Deepfake/5.mov,RealVideo/5.MOV
+6,pfp/6.jpg,Deepfake/6.mp4,RealVideo/6.mp4

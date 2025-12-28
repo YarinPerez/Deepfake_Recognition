@@ -1,0 +1,11 @@
+{
+    "blink_analysis": true,
+    "head_pose_analysis": false,
+    "gaze_analysis": false,
+    "face_match": false,
+    "face_match_details": "Match percentage: 0.00%",
+    "deepfake": true,
+    "processing_time": 39.34016823768616,
+    "label": 1,
+    "expected_face_match": true
+}

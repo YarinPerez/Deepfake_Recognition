@@ -1,0 +1,41 @@
+# TODO
+
+- [x] **Set up the Python virtual environment:**
+    - [x] Create a `.venv` directory using `uv`.
+- [x] **Install dependencies:**
+    - [x] Install `dlib`.
+    - [x] Install `OpenCV`.
+    - [x] Install `numpy`.
+    - [x] Install `scipy`.
+    - [x] Create a `requirements.txt` file.
+    - [x] Install `face_recognition` library.
+- [x] **Download dlib's pre-trained models:**
+    - [x] Download the shape predictor model (`shape_predictor_68_face_landmarks.dat`).
+    - [x] Download the face recognition model (`dlib_face_recognition_resnet_model_v1.dat`).
+- [x] **Implement the core logic:**
+    - [x] Create a `src` directory.
+    - [x] Create a `main.py` file to handle command-line arguments and orchestrate the detection process.
+    - [x] Create a `deepfake_detector.py` module to contain the core deepfake detection logic.
+        - [x] Implement eye-blinking detection.
+        - [x] Implement head-pose analysis.
+        - [x] Implement gaze tracking.
+    - [x] Add processing time measurement to `deepfake_detector.py`.
+    - [x] Add methods to `deepfake_detector.py` for face embedding and comparison.
+    - [x] Update the `detect` method in `deepfake_detector.py` to incorporate face verification.
+- [x] **Implement the evaluation script:**
+    - [x] Create an `evaluation.py` script to run the detector on the dataset and generate the analysis results.
+    - [x] Create a `docs/images` directory to store the generated plots.
+    - [x] Modify `evaluation.py` to calculate and report average processing times.
+    - [x] Modify `evaluation.py` to include face verification metrics.
+    - [i] Modify `evaluation.py` to save JSON output files into the `output` directory.
+- [x] **Create the `README.md` file:**
+    - [x] Write the introduction, installation, and usage sections.
+    - [x] Add the analysis and results, including the generated plots.
+    - [x] List all outside sources.
+    - [x] Update `README.md` to include runtime analysis results.
+    - [x] Update `README.md` to include output file generation information.
+    - [x] Update `README.md` to include face verification information and metrics.
+    - [ ] Update `README.md` to mention the `output` folder.
+- [ ] **Finalize the project:**
+    - [ ] Compile all Python files to `.pyc`.
+    - [ ] Ensure all code adheres to the 150-lines-per-file rule.
