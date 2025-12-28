@@ -69,7 +69,8 @@ To illustrate the concept of deepfakes and the input this program might receive,
 <video src="inputs/DeepFake_dataset/Deepfake/0.mp4" controls muted autoplay loop></video>
 (Note: This video is linked as a local file using an HTML `<video>` tag and may not render directly on all Markdown viewers, including GitHub's web interface. It is intended for local viewing after cloning the repository. Ensure your Markdown viewer supports HTML embedding.)
 <br>
-(For GitHub web interface viewing: [Generated Video on GitHub Assets](https://github.com/AI-RamatGan/Deepfake_Recognition/assets/156947094/e0a0684f-e2c7-4384-a82f-28782a20f922))
+
+https://github.com/user-attachments/assets/b5ef6cf8-1b47-421f-bc8e-ad670d283563
 
 ---
 
